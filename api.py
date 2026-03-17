@@ -1,0 +1,89 @@
+from fastapi import FastAPI, UploadFile, File
+from parser import ResumeParser
+import os
+
+app = FastAPI()
+
+parser = ResumeParser()
+
+
+# -------------------------------
+# METRIC FUNCTION
+# -------------------------------
+
+def calculate_resume_metrics(parsed):
+
+    total_fields = 7
+
+    fields = [
+        parsed["contact_info"].get("name"),
+        parsed["contact_info"].get("email"),
+        parsed["contact_info"].get("phone"),
+        parsed.get("education"),
+        parsed.get("experience"),
+        parsed.get("projects"),
+        parsed.get("skills")
+    ]
+
+    # True positives = extracted fields
+    tp = sum(1 for f in fields if f)
+
+    # False negatives = missing fields
+    fn = total_fields - tp
+
+    # False positives (approx)
+    fp = 0
+
+    # Metrics
+    accuracy = tp / total_fields if total_fields else 0
+    precision = tp / (tp + fp) if (tp + fp) else 0
+    recall = tp / (tp + fn) if (tp + fn) else 0
+    f1_score = (2 * precision * recall / (precision + recall)) if (precision + recall) else 0
+
+    return {
+        "TP": tp,
+        "FP": fp,
+        "FN": fn,
+        "accuracy": round(accuracy,3),
+        "precision": round(precision,3),
+        "recall": round(recall,3),
+        "f1_score": round(f1_score,3)
+    }
+
+
+# -------------------------------
+# HOME ROUTE
+# -------------------------------
+
+@app.get("/")
+def home():
+
+    return {"message": "Resume Parser Running"}
+
+
+# -------------------------------
+# PARSE RESUME
+# -------------------------------
+
+@app.post("/parse")
+async def parse_resume(file: UploadFile = File(...)):
+
+    temp_file = file.filename
+
+    # save uploaded file
+    with open(temp_file, "wb") as f:
+        f.write(await file.read())
+
+    # parse resume
+    data = parser.parse_file(temp_file)
+
+    # calculate metrics
+    metrics = calculate_resume_metrics(data)
+
+    # add metrics to response
+    data["evaluation_metrics"] = metrics
+
+    # delete temp file
+    os.remove(temp_file)
+
+    return data

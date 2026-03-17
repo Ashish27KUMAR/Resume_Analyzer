@@ -1,0 +1,334 @@
+{
+  "technical_skills": [
+    "python",
+    "java",
+    "c",
+    "c++",
+    "javascript",
+    "typescript",
+    "go",
+    "rust",
+    "kotlin",
+    "swift",
+
+    "html",
+    "css",
+    "sass",
+    "bootstrap",
+    "tailwind css",
+    "material ui",
+
+    "react",
+    "react.js",
+    "next.js",
+    "vue.js",
+    "angular",
+    "node.js",
+    "express.js",
+
+    "mongodb",
+    "mysql",
+    "postgresql",
+    "sqlite",
+    "oracle",
+    "sql",
+    "firebase",
+    "redis",
+
+    "fastapi",
+    "flask",
+    "django",
+    "spring boot",
+    "laravel",
+
+    "machine learning",
+    "deep learning",
+    "nlp",
+    "computer vision",
+    "ai",
+    "artificial intelligence",
+
+    "tensorflow",
+    "pytorch",
+    "scikit-learn",
+    "keras",
+    "xgboost",
+    "lightgbm",
+
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+
+    "data analysis",
+    "data science",
+    "data visualization",
+    "big data",
+
+    "hadoop",
+    "spark",
+    "hive",
+    "kafka",
+
+    "git",
+    "github",
+    "gitlab",
+    "bitbucket",
+
+    "docker",
+    "kubernetes",
+    "jenkins",
+    "ci cd",
+
+    "linux",
+    "ubuntu",
+    "bash",
+    "shell scripting",
+
+    "rest api",
+    "graphql",
+    "api development",
+    "microservices",
+
+    "aws",
+    "azure",
+    "google cloud",
+    "cloud computing",
+
+    "figma",
+    "adobe xd",
+    "photoshop",
+    "illustrator",
+    "canva",
+
+    "ui design",
+    "ux design",
+    "wireframing",
+    "prototyping",
+
+    "project management",
+    "agile",
+    "scrum",
+    "kanban",
+
+    "leadership",
+    "team management",
+    "communication",
+    "problem solving",
+
+    "critical thinking",
+    "time management",
+    "collaboration",
+
+    "cybersecurity",
+    "ethical hacking",
+    "penetration testing",
+
+    "network security",
+    "cryptography",
+
+    "blockchain",
+    "web3",
+    "smart contracts",
+    "solidity",
+
+    "android development",
+    "ios development",
+    "flutter",
+    "react native",
+
+    "game development",
+    "unity",
+    "unreal engine",
+
+    "robotics",
+    "embedded systems",
+    "iot",
+    "arduino",
+    "raspberry pi",
+
+    "signal processing",
+    "control systems",
+
+    "power systems",
+    "electrical circuits",
+
+    "mechanical design",
+    "cad",
+    "solidworks",
+    "autocad",
+
+    "thermodynamics",
+    "fluid mechanics",
+
+    "civil engineering",
+    "structural analysis",
+    "construction management",
+
+    "surveying",
+    "transportation engineering",
+
+    "biotechnology",
+    "bioinformatics",
+    "genetics",
+
+    "chemistry",
+    "organic chemistry",
+    "analytical chemistry",
+
+    "mathematics",
+    "statistics",
+    "linear algebra",
+    "probability",
+
+    "operations research",
+    "optimization",
+
+    "financial analysis",
+    "accounting",
+    "economics",
+
+    "marketing",
+    "digital marketing",
+    "seo",
+    "content marketing",
+
+    "social media marketing",
+    "email marketing",
+
+    "business analysis",
+    "product management",
+
+    "supply chain management",
+    "logistics",
+
+    "human resource management",
+    "recruitment",
+
+    "teaching",
+    "curriculum development",
+    "training",
+
+    "research",
+    "technical writing",
+    "documentation",
+
+    "public speaking",
+    "presentation skills",
+
+    "customer service",
+    "negotiation",
+
+    "event management",
+    "community management",
+
+    "video editing",
+    "premiere pro",
+    "after effects",
+
+    "animation",
+    "motion graphics",
+
+    "3d modeling",
+    "blender",
+
+    "game design",
+    "level design",
+
+    "data engineering",
+    "etl",
+    "data pipelines",
+
+    "data warehousing",
+    "snowflake",
+    "redshift",
+
+    "business intelligence",
+    "power bi",
+    "tableau",
+
+    "excel",
+    "advanced excel",
+    "vba",
+
+    "nosql",
+    "graphql",
+    "grpc",
+
+    "web security",
+    "oauth",
+    "jwt",
+
+    "devops",
+    "infrastructure as code",
+    "terraform",
+    "ansible",
+
+    "server administration",
+    "network administration",
+
+    "cloud architecture",
+    "distributed systems",
+
+    "software testing",
+    "unit testing",
+    "integration testing",
+
+    "automation testing",
+    "selenium",
+    "cypress",
+
+    "quality assurance",
+    "bug tracking",
+    "jira",
+
+    "agriculture",
+    "agri technology",
+
+    "environmental science",
+    "sustainability",
+
+    "geospatial analysis",
+    "gis",
+
+    "urban planning",
+    "landscape design",
+
+    "sports analytics",
+    "health informatics",
+
+    "medical imaging",
+    "clinical research",
+
+    "psychology",
+    "behavioral science",
+
+    "law",
+    "legal research",
+
+    "education technology",
+    "e learning",
+
+    "virtual reality",
+    "augmented reality",
+    "mixed reality",
+
+    "digital signal processing",
+    "image processing",
+
+    "quantum computing",
+
+    "nanotechnology",
+
+    "renewable energy",
+    "solar energy",
+    "wind energy",
+    "graphic design",
+    "logo design",
+    "branding",
+    "poster design",
+    "illustration",
+    "visual design"
+  ]
+}
