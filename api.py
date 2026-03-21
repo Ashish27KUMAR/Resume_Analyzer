@@ -1,4 +1,5 @@
 from fastapi import FastAPI, UploadFile, File
+from fastapi.responses import RedirectResponse
 from parser import ResumeParser
 import os
 
@@ -58,7 +59,7 @@ def calculate_resume_metrics(parsed):
 @app.get("/")
 def home():
 
-    return {"message": "Resume Parser Running"}
+    return RedirectResponse(url="/docs")
 
 
 # -------------------------------
