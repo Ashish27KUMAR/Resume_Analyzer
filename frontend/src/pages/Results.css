@@ -1,0 +1,242 @@
+.results-page {
+  padding-top: 100px;
+  min-height: calc(100vh - 80px);
+  padding-bottom: 40px;
+}
+
+.dashboard-container {
+  display: flex;
+  gap: 24px;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: calc(100vh - 160px);
+}
+
+.dashboard-sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(15, 20, 35, 0.6);
+}
+
+.sidebar-header {
+  padding: 24px;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.metrics-summary {
+  margin-top: 24px;
+  text-align: center;
+  background: rgba(0,0,0,0.2);
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.02);
+}
+
+.metric-score {
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.sidebar-nav {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  padding: 14px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: hsl(var(--text-main));
+}
+
+.sidebar-link.active {
+  background: hsla(var(--primary), 0.15);
+  color: hsl(var(--primary-glow));
+  font-weight: 600;
+}
+
+.dashboard-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding-right: 12px;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.dashboard-scroll-area {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.all-view-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Data Cards */
+.data-card {
+  padding: 30px;
+  background: rgba(20, 25, 40, 0.5);
+  border-radius: 24px;
+}
+
+.card-title {
+  color: hsl(var(--text-main));
+  margin-bottom: 24px;
+  font-size: 1.3rem;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 12px;
+}
+
+.card-content {
+  color: hsl(var(--text-main));
+}
+
+/* Grids & Views */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.info-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.info-value {
+  font-size: 1.05rem;
+  word-break: break-all;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+}
+
+.timeline-view {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+
+.timeline-node {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: hsl(var(--primary-glow));
+  margin-top: 6px;
+  position: relative;
+  flex-shrink: 0;
+  box-shadow: 0 0 10px hsl(var(--primary-glow));
+}
+
+.timeline-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  left: 6px;
+  width: 2px;
+  height: calc(100% + 6px);
+  background: var(--glass-border);
+}
+
+.timeline-content {
+  flex: 1;
+}
+
+.xp-title {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+  color: hsl(var(--text-main));
+}
+
+.xp-company {
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.xp-desc {
+  color: hsl(var(--text-muted));
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .dashboard-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .dashboard-sidebar {
+    width: 100%;
+  }
+}

@@ -1,9 +1,21 @@
 from fastapi import FastAPI, UploadFile, File
-from fastapi.responses import RedirectResponse
+from fastapi.responses import RedirectResponse, FileResponse
+from fastapi.staticfiles import StaticFiles
+from fastapi.middleware.cors import CORSMiddleware
 from parser import ResumeParser
 import os
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+parser = ResumeParser()
 
 parser = ResumeParser()
 
@@ -56,9 +68,8 @@ def calculate_resume_metrics(parsed):
 # HOME ROUTE
 # -------------------------------
 
-@app.get("/")
-def home():
-
+@app.get("/api/docs")
+def docs_redirect():
     return RedirectResponse(url="/docs")
 
 
@@ -88,3 +99,17 @@ async def parse_resume(file: UploadFile = File(...)):
     os.remove(temp_file)
 
     return data
+
+# -------------------------------
+# SPA ROUTING (MUST BE AT BOTTOM)
+# -------------------------------
+
+if os.path.exists("frontend/dist"):
+    app.mount("/assets", StaticFiles(directory="frontend/dist/assets"), name="assets")
+
+@app.get("/{full_path:path}")
+async def serve_spa(full_path: str):
+    dist_index = "frontend/dist/index.html"
+    if os.path.exists(dist_index):
+        return FileResponse(dist_index)
+    return {"message": "Frontend not built yet. Please run 'npm run build' inside the frontend directory."}
